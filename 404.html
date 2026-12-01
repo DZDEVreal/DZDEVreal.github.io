@@ -3,13 +3,19 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="theme-color" content="#ffffff" />
-        <meta name="color-scheme" content="light" />
+        <meta name="theme-color" content="#0a0a0a" />
+        <meta name="color-scheme" content="dark" />
         <title>404 // Dz Dev</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Silkscreen:wght@400;700&display=swap"
+            rel="stylesheet"
+        />
         <link
             rel="icon"
             type="image/svg+xml"
-            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffffff'/%3E%3Crect x='1' y='1' width='30' height='30' fill='none' stroke='%23333333'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='18' font-style='italic' fill='%23000000' text-anchor='middle'%3Edz%3C/text%3E%3C/svg%3E"
+            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Crect x='1' y='1' width='30' height='30' fill='none' stroke='%23555555'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='14' fill='%23ececec' text-anchor='middle'%3EDZ%3C/text%3E%3C/svg%3E"
         />
         <link rel="stylesheet" href="styles.css" />
     </head>
@@ -17,15 +23,13 @@
         <div class="error-wrap">
             <div class="panel error-panel">
                 <div class="panel-bar">
-                    <span>error.log</span>
-                    <span>file not found</span>
+                    <span class="panel-bar-title">error.log</span>
+                    <span class="panel-bar-meta">file not found</span>
                 </div>
                 <div class="panel-body">
-                    <div class="error-code" aria-hidden="true">404</div>
-                    <p class="error-msg">
-                        Nothing here. The page wandered off into the stacks.
-                    </p>
-                    <a class="error-link" href="/">&larr; Back home</a>
+                    <p class="error-code">404</p>
+                    <p class="error-msg">The file you asked for is not here.</p>
+                    <a href="/" class="error-link">Return home</a>
                 </div>
             </div>
         </div>

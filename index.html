@@ -3,9 +3,9 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="theme-color" content="#ffffff" />
-        <meta name="color-scheme" content="light" />
-        <title>Dz Dev // Field Notes</title>
+        <meta name="theme-color" content="#0a0a0a" />
+        <meta name="color-scheme" content="dark" />
+        <title>Dz Dev</title>
         <meta
             name="description"
             content="Dz Dev. Software developer working in C, C++, and Python."
@@ -24,155 +24,141 @@
                 "sameAs": [
                     "https://github.com/DZDEVreal",
                     "https://x.com/DZDEVreal",
-                    "https://www.instagram.com/not.dz.dev/"
+                    "https://www.instagram.com/dzdevreal/"
                 ]
             }
         </script>
-        <meta property="og:title" content="Dz Dev // Field Notes" />
+
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://dzdevreal.github.io/" />
+        <meta property="og:title" content="Dz Dev" />
         <meta
             property="og:description"
             content="Software developer working in C, C++, and Python."
         />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://dzdevreal.github.io/" />
-        <meta
-            property="og:image"
-            content="https://dzdevreal.github.io/pp.png"
-        />
-        <meta property="og:image:alt" content="Dz Dev profile picture" />
         <meta name="twitter:card" content="summary" />
-        <meta name="twitter:title" content="Dz Dev // Field Notes" />
+        <meta name="twitter:title" content="Dz Dev" />
         <meta
             name="twitter:description"
             content="Software developer working in C, C++, and Python."
         />
-        <meta name="twitter:image" content="https://dzdevreal.github.io/pp.png" />
+
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Silkscreen:wght@400;700&display=swap"
+            rel="stylesheet"
+        />
         <link
             rel="icon"
             type="image/svg+xml"
-            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffffff'/%3E%3Crect x='1' y='1' width='30' height='30' fill='none' stroke='%23333333'/%3E%3Ctext x='16' y='22' font-family='monospace' font-size='18' font-style='italic' fill='%23000000' text-anchor='middle'%3Edz%3C/text%3E%3C/svg%3E"
-        />
-        <link
-            rel="preload"
-            as="image"
-            href="pp.png"
-            type="image/png"
-            fetchpriority="high"
+            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Crect x='1' y='1' width='30' height='30' fill='none' stroke='%23555555'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='14' fill='%23ececec' text-anchor='middle'%3EDZ%3C/text%3E%3C/svg%3E"
         />
         <link rel="stylesheet" href="styles.css" />
-        <noscript>
-            <style>
-                .reveal,
-                [data-stagger] > * {
-                    opacity: 1 !important;
-                    transform: none !important;
-                }
-            </style>
-        </noscript>
     </head>
-    <body id="top">
-        <a class="skip" href="#main">skip to content</a>
-        <script>
-            document.documentElement.classList.add("js");
-            document.body.classList.add("js");
-        </script>
+    <body>
+        <a href="#content" class="skip">Skip to content</a>
 
-        <header class="site-header" aria-label="Site header">
+        <header class="site-header">
             <div class="header-inner">
-                <span class="window-dots" aria-hidden="true"
-                    ><i></i><i></i><i></i
-                ></span>
-                <a class="brand" href="#top"
-                    >dzdev@local<span class="cursor">_</span></a
-                >
+                <div class="window-controls" aria-hidden="true">
+                    <i></i><i></i><i></i>
+                </div>
+                <a class="brand" href="#top" aria-label="Top of page">
+                    DZDEV.EXE<span class="cursor" aria-hidden="true">_</span>
+                </a>
+                <nav aria-label="Primary">
+                    <ul class="directory" id="navLinks">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#socials">Socials</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
                 <button
-                    type="button"
                     class="hamburger"
                     id="hamburgerBtn"
-                    aria-label="Menu"
+                    aria-label="Open menu"
                     aria-expanded="false"
                     aria-controls="mobileMenu"
                 >
                     <span></span><span></span><span></span>
                 </button>
-                <ul class="directory" id="navLinks">
-                    <li><a href="#about" class="active">About</a></li>
-                    <li><a href="#cv">CV</a></li>
-                    <li><a href="#elsewhere">Elsewhere</a></li>
-                    <li><a href="#contact">Contact</a></li>
-                </ul>
             </div>
         </header>
 
-        <nav class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+        <div class="mobile-menu" id="mobileMenu">
             <a href="#about">About</a>
-            <a href="#cv">CV</a>
-            <a href="#elsewhere">Elsewhere</a>
+            <a href="#skills">Skills</a>
+            <a href="#socials">Socials</a>
             <a href="#contact">Contact</a>
-        </nav>
+        </div>
 
-        <main id="main">
+        <main id="content">
             <section id="about" class="panel reveal" aria-labelledby="about-title">
                 <div class="panel-bar">
-                    <span>about.txt</span>
-                    <span>~/home</span>
+                    <span class="panel-bar-title">about.txt</span>
+                    <span class="panel-bar-meta">readonly</span>
                 </div>
                 <div class="panel-body">
-                    <div class="hero-grid" data-stagger>
-                        <img
-                            src="pp.png"
-                            alt="Dz Dev profile picture"
-                            class="avatar"
-                            width="96"
-                            height="96"
-                            loading="eager"
-                            fetchpriority="high"
-                            decoding="async"
-                            onerror="this.onerror=null;this.src='https://github.com/DZDEVreal.png?size=192';"
-                        />
+                    <p class="section-tag" id="about-title">about</p>
+                    <div class="hero-grid">
+                        <div class="avatar-frame">
+                            <img
+                                class="avatar"
+                                src="pp.png"
+                                alt="Dz Dev avatar"
+                                width="96"
+                                height="96"
+                                loading="eager"
+                                decoding="async"
+                            />
+                        </div>
                         <div>
-                            <h1 id="about-title" class="hero-title">
-                                i build software that works.
-                            </h1>
+                            <h1 class="hero-title">Software developer.</h1>
+                            <p class="hero-sub">C, C++, and Python. I like systems that stay out of the way.</p>
                         </div>
                     </div>
-
-                    <div class="about-copy" data-stagger>
+                    <div class="about-copy">
                         <p>
-                            I write code, mostly <strong>C, C++, and Python.</strong>
+                            I'm Dz Dev. I build software close to the machine and
+                            tools that make daily work simpler.
                         </p>
                         <p>
-                            Low level by preference, but I use whatever the job
-                            calls for.
+                            Most of my time goes into C, C++, and Python on Linux.
+                            I care about clear behavior, small surfaces, and code
+                            that is easy to maintain.
                         </p>
-                        <p class="aside">still learning. that's the point.</p>
+                        <p class="aside">
+                            Open to interesting projects and good problems.
+                        </p>
                     </div>
                 </div>
             </section>
 
-            <section id="cv" class="panel reveal" aria-labelledby="cv-title">
+            <section id="skills" class="panel reveal" aria-labelledby="skills-title">
                 <div class="panel-bar">
-                    <span>cv.txt</span>
-                    <span>pending</span>
+                    <span class="panel-bar-title">skills.cfg</span>
+                    <span class="panel-bar-meta">system</span>
                 </div>
                 <div class="panel-body">
-                    <h2 id="cv-title" class="section-tag">cv</h2>
-                    <p class="cv-headline">Coming soon.</p>
-                    <p class="cv-copy">Still writing it.</p>
+                    <p class="section-tag" id="skills-title">skills</p>
+                    <div class="badge-grid" data-stagger>
+                        <span class="badge">C</span>
+                        <span class="badge">C++</span>
+                        <span class="badge">Python</span>
+                        <span class="badge">Linux</span>
+                    </div>
                 </div>
             </section>
 
-            <section
-                id="elsewhere"
-                class="panel reveal"
-                aria-labelledby="elsewhere-title"
-            >
+            <section id="socials" class="panel reveal" aria-labelledby="socials-title">
                 <div class="panel-bar">
-                    <span>links.html</span>
-                    <span>88 &times; 31</span>
+                    <span class="panel-bar-title">socials.lnk</span>
+                    <span class="panel-bar-meta">external</span>
                 </div>
                 <div class="panel-body">
-                    <h2 id="elsewhere-title" class="section-tag">elsewhere</h2>
+                    <p class="section-tag" id="socials-title">socials</p>
                     <div class="badge-grid" data-stagger>
                         <a
                             href="https://github.com/DZDEVreal"
@@ -189,14 +175,14 @@
                             >X<span class="sr-only"> profile</span></a
                         >
                         <a
-                            href="https://www.instagram.com/not.dz.dev/"
+                            href="https://www.instagram.com/dzdevreal/"
                             target="_blank"
                             rel="noopener noreferrer"
                             class="badge"
                             >Instagram<span class="sr-only"> profile</span></a
                         >
                         <a
-                            href="https://discord.com/users/1375805422132400138"
+                            href="https://discord.com/users/dzdev"
                             target="_blank"
                             rel="noopener noreferrer"
                             class="badge"
@@ -208,14 +194,14 @@
 
             <section id="contact" class="panel reveal" aria-labelledby="contact-title">
                 <div class="panel-bar">
-                    <span>contact.mail</span>
-                    <span>no forms</span>
+                    <span class="panel-bar-title">contact.msg</span>
+                    <span class="panel-bar-meta">no forms</span>
                 </div>
                 <div class="panel-body">
-                    <h2 id="contact-title" class="section-tag">contact</h2>
-                    <p class="contact-title">Email me.</p>
+                    <p class="section-tag" id="contact-title">contact</p>
+                    <h2 class="contact-title">Send a message.</h2>
                     <p class="contact-copy">
-                        One click copies it. Or press <kbd>C</kbd> anywhere.
+                        Click to copy the email address, or press <kbd>C</kbd> anywhere on the page.
                     </p>
                     <a
                         href="mailto:dz.dev.horror@gmail.com"
@@ -229,6 +215,12 @@
                 </div>
             </section>
         </main>
+
+        <div class="status-bar" aria-hidden="true">
+            <span class="status-cell">DZDEV.EXE</span>
+            <span class="status-cell">VANTABLACK</span>
+            <span class="status-cell">READY</span>
+        </div>
 
         <div class="toast" id="toast" role="status" aria-live="polite"></div>
         <button class="back-to-top" id="backToTop" aria-label="Back to top">
@@ -251,7 +243,7 @@
                     btn.setAttribute("aria-expanded", open ? "true" : "false");
                     btn.setAttribute(
                         "aria-label",
-                        open ? "Close menu" : "Menu",
+                        open ? "Close menu" : "Open menu",
                     );
                 }
 
