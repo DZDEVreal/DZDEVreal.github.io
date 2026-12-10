@@ -1,3 +1,4 @@
-# Dz Dev
+# Dz Dev Portfolio
 
-Personal site. Plain HTML, CSS, and JS. Hosted on GitHub Pages.
+A single-page, monochrome portfolio for Dz Dev. Plain HTML, CSS, and
+JavaScript. Hosted on GitHub Pages.

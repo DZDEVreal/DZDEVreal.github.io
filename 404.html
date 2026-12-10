@@ -1,37 +1,56 @@
 <!doctype html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <meta name="theme-color" content="#0a0a0a" />
-        <meta name="color-scheme" content="dark" />
-        <title>404 // Dz Dev</title>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-        <link
-            href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Silkscreen:wght@400;700&display=swap"
-            rel="stylesheet"
-        />
-        <link
-            rel="icon"
-            type="image/svg+xml"
-            href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a0a0a'/%3E%3Crect x='1' y='1' width='30' height='30' fill='none' stroke='%23555555'/%3E%3Ctext x='16' y='21' font-family='monospace' font-size='14' fill='%23ececec' text-anchor='middle'%3EDZ%3C/text%3E%3C/svg%3E"
-        />
-        <link rel="stylesheet" href="styles.css" />
-    </head>
-    <body>
-        <div class="error-wrap">
-            <div class="panel error-panel">
-                <div class="panel-bar">
-                    <span class="panel-bar-title">error.log</span>
-                    <span class="panel-bar-meta">file not found</span>
-                </div>
-                <div class="panel-body">
-                    <p class="error-code">404</p>
-                    <p class="error-msg">The file you asked for is not here.</p>
-                    <a href="/" class="error-link">Return home</a>
-                </div>
-            </div>
-        </div>
-    </body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <meta name="robots" content="noindex" />
+    <title>404 | Dz Dev</title>
+    <meta name="description" content="Page not found." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230a0a0a'/%3E%3Crect x='1' y='1' width='62' height='62' rx='13' fill='none' stroke='%23333333'/%3E%3Ctext x='32' y='41' font-family='Arial, sans-serif' font-size='23' font-weight='700' letter-spacing='-1' fill='%23f4f4f4' text-anchor='middle'%3EDZ%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="error-page">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="grain" aria-hidden="true"></div>
+
+    <main class="error-main" id="main">
+      <a class="error-brand" href="/" aria-label="Dz Dev, back home">
+        <span class="brand-mark" aria-hidden="true">DZ</span>
+        <span>Dz Dev</span>
+      </a>
+
+      <h1 class="error-code">404</h1>
+      <p class="error-title">Page not found.</p>
+      <p class="error-copy">
+        The link may be broken, or the page may have moved.
+      </p>
+
+      <div class="error-actions">
+        <a class="btn btn--solid" href="/">
+          Back home
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+            <path d="M19 12H5m0 0 6-6m-6 6 6 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <a class="btn btn--outline" href="https://github.com/DZDEVreal" target="_blank" rel="noopener noreferrer">
+          GitHub
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false">
+            <path d="M7 17 17 7M8 7h9v9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </main>
+  </body>
 </html>
